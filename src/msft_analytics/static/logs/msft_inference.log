@@ -3214,3 +3214,9 @@
 2026-12-06 14:05:12,512 - INFO - Datos Cargados Y Preprocesados Correctamente
 2026-12-06 14:05:12,512 - INFO - Iniciando Predicción Para 7 Días
 2026-12-06 14:05:12,822 - INFO - Predicción Completada Correctamente
+2026-12-07 16:33:55,300 - INFO - Cargando LSTM Desde: src/msft_analytics/static/models/model.pkl
+2026-12-07 16:33:58,984 - INFO - LSTM Cargado Correctamente (Ventana=30)
+2026-12-07 16:33:58,984 - INFO - Leyendo Datos Desde: src/msft_analytics/static/data/historical_enriched.csv
+2026-12-07 16:33:59,008 - INFO - Datos Cargados Y Preprocesados Correctamente
+2026-12-07 16:33:59,008 - INFO - Iniciando Predicción Para 7 Días
+2026-12-07 16:33:59,504 - INFO - Predicción Completada Correctamente
